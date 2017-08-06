@@ -12,6 +12,7 @@ This app will help to save pets.
 - GeoLocation.
 - Json.
 - Firebase.
+- Google Maps.
 
 ## YouTube link
 https://www.youtube.com/watch?v=yRdhkAnIS7c
